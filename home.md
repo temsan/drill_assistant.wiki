@@ -1,3 +1,5 @@
+# Тестовое задание Prompt Engineer   AI QA Engineer   Python Backend Developer Junior
+
 ## Задача: Разработка промптов для AI-менеджера по продажам бурового оборудования
 
 ### Описание:
